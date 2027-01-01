@@ -1,0 +1,8 @@
+baseURL="https://circuit-tech-lab.pages.dev/"
+title="Circuit Tech Lab — AI Tools for Work"
+languageCode="en-us"
+[params]
+description="Practical ai tools, automation, prompts and productivity software — independent guides, comparisons and tools."
+accent="#ff5c8a"
+[markup.goldmark.renderer]
+unsafe=true
