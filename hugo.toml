@@ -1,4 +1,4 @@
-baseURL="https://circuit-tech-lab.pages.dev/"
+baseURL="https://circuit-tech-lab.netlify.app/"
 title="Circuit Tech Lab — AI Tools for Work"
 languageCode="en-us"
 [params]
